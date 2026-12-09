@@ -1,0 +1,312 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #ede9fe, #f5f3ff);
+  min-height: 100vh;
+  color: #1e293b;
+}
+
+/* Main Container */
+
+.container {
+  width: 92%;
+  max-width: 1450px;
+  margin: 35px auto;
+}
+
+/* Header */
+
+header {
+  background: linear-gradient(120deg, #312e81, #5b21b6, #7c3aed);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(91, 33, 182, 0.2);
+}
+
+header h1 {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  color: #ddd6fe;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Dashboard */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.card {
+  padding: 30px 20px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.08);
+  border-bottom: 4px solid #8b5cf6;
+  transition: all 0.3s ease;
+}
+
+.card:nth-child(1) {
+  border-bottom-color: #6366f1;
+}
+
+.card:nth-child(2) {
+  border-bottom-color: #f59e0b;
+}
+
+.card:nth-child(3) {
+  border-bottom-color: #0ea5e9;
+}
+
+.card:nth-child(4) {
+  border-bottom-color: #10b981;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(79, 70, 229, 0.15);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.card h2 {
+  color: #4f46e5;
+  font-size: 34px;
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+/* Sections */
+
+.form-section,
+.table-section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 28px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.07);
+}
+
+.form-section h2,
+.table-section h2 {
+  color: #312e81;
+  font-size: 21px;
+  margin-bottom: 22px;
+  font-weight: 700;
+}
+
+/* Form */
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  background: #f8fafc;
+  color: #1e293b;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #8b5cf6;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+select option {
+  color: #1e293b;
+  background: white;
+}
+
+textarea {
+  grid-column: span 2;
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Buttons */
+
+button {
+  padding: 13px 20px;
+  background: linear-gradient(120deg, #4f46e5, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button {
+  grid-column: span 2;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 15px rgba(79, 70, 229, 0.25);
+}
+
+/* Delete Button */
+
+.delete {
+  background: #ef4444;
+  margin: 4px;
+}
+
+.delete:hover {
+  background: #dc2626;
+}
+
+/* Table */
+
+.table-section > select {
+  max-width: 200px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: linear-gradient(120deg, #312e81, #5b21b6);
+  color: white;
+  padding: 16px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+td {
+  padding: 14px 10px;
+  text-align: center;
+  color: #334155;
+  font-size: 13px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+  background: #f5f3ff;
+}
+
+tr:nth-child(odd) {
+  background: #ffffff;
+}
+
+tbody tr:hover {
+  background: #ede9fe;
+}
+
+/* Table Dropdown */
+
+td select {
+  padding: 8px;
+  font-size: 12px;
+  min-width: 115px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    margin: 15px auto;
+  }
+
+  header {
+    padding: 28px 15px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .card {
+    padding: 20px 12px;
+  }
+
+  .card h3 {
+    font-size: 12px;
+  }
+
+  .card h2 {
+    font-size: 26px;
+  }
+
+  .form-section,
+  .table-section {
+    padding: 18px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  textarea,
+  form button {
+    grid-column: span 1;
+  }
+
+  .table-section {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 750px;
+  }
+}
